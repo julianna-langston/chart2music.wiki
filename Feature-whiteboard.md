@@ -23,6 +23,16 @@ Github badges
 * code coverage
 * documentation?
 * is building
+* vulnerabilities
+* dependents size
+* license
+* license scan
+* minzipped size
+* types: included
+* dependency count: 0
+* code quality: js/ts
+* JS Tests
+* BrowserStack (Karma tests)
 
 Website
 * Getting started
