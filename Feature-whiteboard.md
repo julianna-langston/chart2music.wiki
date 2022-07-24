@@ -12,8 +12,12 @@
 * pass-through keyboard commands
 ** include custom objects with data
 * chart types
-** candlesticks
-** box plots
+ ** candlesticks
+ ** box plots
+ ** error bars
+ ** radar plots, aka star plots
+* mobile interactions
+* Play All (Groups)
 
 Website
 * Getting started
@@ -23,7 +27,7 @@ Website
 
 
 Bigger
-* Validate input
+* Validate input - (Done: 0.3)
 * Plugin for custom chart interactions
 * Internationalization
 * Google Sheets / MS Excel plugin
