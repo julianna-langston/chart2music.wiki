@@ -18,6 +18,12 @@
  ** radar plots, aka star plots
 * mobile interactions
 
+Github badges
+* npm version
+* code coverage
+* documentation?
+* is building
+
 Website
 * Getting started
 * Demo / gallery
@@ -26,7 +32,6 @@ Website
 
 
 Bigger
-* Validate input - (Done: 0.3)
 * Plugin for custom chart interactions
 * Internationalization
 * Google Sheets / MS Excel plugin
