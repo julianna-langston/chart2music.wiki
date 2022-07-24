@@ -12,7 +12,6 @@
 * pass-through keyboard commands
 ** include custom objects with data
 * chart types
- ** candlesticks
  ** box plots
  ** error bars
  ** radar plots, aka star plots
