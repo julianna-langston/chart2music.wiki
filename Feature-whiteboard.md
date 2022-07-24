@@ -17,7 +17,6 @@
  ** error bars
  ** radar plots, aka star plots
 * mobile interactions
-* Play All (Groups)
 
 Website
 * Getting started
