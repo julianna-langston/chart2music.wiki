@@ -16,6 +16,8 @@
  ** error bars
  ** radar plots, aka star plots
 * mobile interactions
+* streaming data
+* enabling zoom interactions
 
 Github badges
 * npm version
