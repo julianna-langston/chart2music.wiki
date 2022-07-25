@@ -6,7 +6,6 @@
 ** Shift/pop data
 * Custom chart description
 * Custom point description
-* streaming mode
 * earcon support
 * include supported browsers in the package.json
 * pass-through keyboard commands
