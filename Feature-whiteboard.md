@@ -1,3 +1,4 @@
+* minify output (how much size will it actually save?)
 * convert types to interfaces
 * Break out SpeechAccessBridge into its own repo
 * Make the Hotkey dialog nicer
